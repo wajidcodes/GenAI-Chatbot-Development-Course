@@ -112,7 +112,8 @@ GenAI-Chatbot-Development-Course/
 │   ├── notes.md
 │   └── task.md
 ├── Tasks/
-│   └── LinkedIn outreach workflow exports
+│   ├── linkedin-outreach-workflow-dry-run.json
+│   └── linkedin-outreach-workflow-original.json
 └── LICENSE
 ```
 
