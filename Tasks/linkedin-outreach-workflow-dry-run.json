@@ -81,7 +81,7 @@
               "id": "a5",
               "name": "apify_actor_id",
               "type": "string",
-              "value": "osamih~linkedin-jobs-scraper"
+              "value": "fetch_cat~linkedin-jobs-scraper"
             },
             {
               "id": "a6",
@@ -153,7 +153,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ title: $json.title, location: $json.location, rows: Number($json.rows) }) }}",
+        "jsonBody": "={{ JSON.stringify({ keywords: [$json.title], location: $json.location, maxItems: Number($json.rows) }) }}",
         "options": {
           "timeout": 300000
         }
@@ -509,7 +509,7 @@
     },
     {
       "parameters": {
-        "content": "## Apify\nHTTP Request runs the actor synchronously and returns dataset items. Auth = Header Auth credential (Authorization: Bearer <token>). Change actor id in Config. Check the actor's Input tab if you switch actors.",
+        "content": "## Apify (fetch_cat/linkedin-jobs-scraper)\nHTTP Request runs the actor synchronously and returns dataset items. Auth = Header Auth credential (Authorization: Bearer <token>). Change actor id in Config. Check the actor's Input tab if you switch actors.",
         "height": 180,
         "width": 300,
         "color": 6
